@@ -128,7 +128,20 @@
       ]
     }
   ],
-  "faqs": [],
+  "faqs": [
+    {
+      "question": "Does the Oura and Counsel Health deal change anything for my practice this year?",
+      "answer": "Not this year. The agreement was announced on November 10th and Oura says it expects to close near the end of 2026, so nothing new reaches a patient in the next few weeks. What it changes is the medium-term question: what a membership is charging for, once continuous data and a physician who can prescribe are both available on a subscription."
+    },
+    {
+      "question": "Do I need to do anything before January 1st about electronic prior authorization?",
+      "answer": "One thing. Ask your electronic health record, prior authorization tool or billing company which payers they go live with on day one, and whether the capability sits in your current licence or is priced separately. The rule binds the health plans rather than physicians, so a plan can be entirely compliant on January 1st while your office is still faxing."
+    },
+    {
+      "question": "Can a patient pay a concierge membership fee out of a health savings account?",
+      "answer": "Only where the arrangement meets the direct primary care definition in IRS Notice 2026-05. A practice that bills insurance for primary care services generally sits outside that definition, so the first step is establishing which side of the line your own billing structure puts you on. That is a question for counsel rather than for this issue."
+    }
+  ],
   "sources": [
     {
       "id": "s1",
