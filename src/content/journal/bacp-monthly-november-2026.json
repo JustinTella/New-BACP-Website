@@ -1,0 +1,282 @@
+{
+  "slug": "bacp-monthly-november-2026",
+  "title": "BACP Monthly: AI Tools, Longevity & Concierge Market Watch",
+  "description": "The November 2026 BACP Monthly: Oura's $625M purchase of Counsel Health, Optum selling New York practices, a cash-pay longevity workup read honestly, and electronic prior authorisation on January 1st.",
+  "excerpt": "A consumer device company bought its way into primary care in the same month the largest employer of physicians in the country started selling.",
+  "category": "BACP Monthly",
+  "format": "Field note",
+  "status": "published",
+  "publishedAt": "2026-11-24T09:00:00-08:00",
+  "modifiedAt": "2026-11-25T12:00:00-08:00",
+  "author": "Blue Angel Journal",
+  "aiAssisted": true,
+  "intro": "Welcome, and thank you for reading. The BACP Monthly is our proprietary newsletter, curated for Blue Angel physicians and written for you rather than for a public audience. The goal each month is a simple one: to read widely on your behalf and summarise the articles and news we think are genuinely noteworthy, with a plain note on what each is good for and where it deserves scepticism.",
+  "takeaways": [
+    "Northwestern, Weill Cornell and Mayo now sell cash-pay longevity workups at up to $5,500 a year, and the biological age scores at their centre are the weakest part of them.",
+    "Superpower publishes a 152-compound peptide index with a pre-order banner across the top, so patients arrive already fluent in names like Ipamorelin and CJC-1295.",
+    "IRS Notice 2026-05 lets qualifying direct primary care fees be paid with pre-tax health savings account dollars, though a practice that bills insurance probably sits outside it.",
+    "UnitedHealthcare's Avery assistant telephones primary care offices to book appointments, heading for 20.5 million members, so some of your front desk's calls are now software.",
+    "Utah has let Nolla Health issue first-time acne prescriptions by software at $4.99 a month, under staged physician oversight that other states are likely to copy.",
+    "Quest found unauthorised access to the Quanum lab-ordering system the same week PHP patched two critical flaws, and both land on your own dependencies rather than a hospital's.",
+    "Electronic prior authorisation becomes mandatory for covered plans on January 1st, but the rule binds plans, so whether you feel it is a question for your record vendor.",
+    "Oura, the smart-ring company, is buying the AI primary care platform Counsel Health for a reported $625 million, putting a consumer device maker into diagnosing and prescribing.",
+    "Optum is selling New York physician practices to Northwell and Westchester Medical Center in December, while November's largest health raise, $5 billion, went to drug design rather than to care."
+  ],
+  "sections": [
+    {
+      "id": "biz-oura",
+      "title": "Business News: Oura is buying a primary care platform, and it can prescribe",
+      "paragraphs": [
+        "On November 10th Oura, the smart-ring company, said it had entered a definitive agreement to acquire Counsel Health, the AI-native, physician-supervised care platform it has partnered with since May. Oura's own announcement states no price; TechCrunch reported $625 million in cash, so the figure is the press's rather than the company's. Counsel has been inside the Oura app since June. By Oura's own description, its medical AI answers health questions, interprets lab results and points to a next step, and Counsel physicians diagnose, treat, order labs and prescribe when appropriate. More than half of Counsel users in Oura Labs have chosen to share their ring data with the physician they are speaking to.",
+        "The reason this belongs in front of you rather than in a gadget column is that the pitch is yours. Access to a physician who already knows your history, without the wait, is what a membership practice sells, and it is now being offered by a company with six million members and a subscription already in place. On context and limits: TechCrunch reports the deal followed Oura postponing an initial public offering valued at up to $2.2 billion, and puts Oura's revenue at $533 million for the quarter ended September 30th, up 153 percent year over year. Counsel's chief executive joins as chief clinical AI officer with 70 staff, per Bloomberg. One discrepancy worth carrying: Oura says the acquisition closes near the end of this year while TechCrunch's write-up says before the end of 2027, and the company's own statement is the better source until a filing settles it."
+      ]
+    },
+    {
+      "id": "biz-dealflow",
+      "title": "Business News: The rest of the month's deal flow",
+      "paragraphs": [
+        "Optum is selling New York physician practice assets to two health systems. Northwell Health is taking up to 87 physicians and 47 advanced practice providers across obstetrics and gynaecology, orthopaedics, surgery, urology, allergy and hospital medicine, in a deal set to close on December 7th, and Westchester Medical Center is taking four sites employing 25 physicians and 11 advanced practice providers, set to close on December 4th. Optum Health reported first-quarter 2026 revenue of $24.1 billion, down 3 percent year over year, and says it will keep focusing on primary care, paediatrics and ambulatory specialties in New York. Reporting differs on the precise purchasing entity and on the Westchester date, and neither deal had closed when this was written, so the New York State Department of Health transaction notices are the authority.",
+        "The month's largest health raise was not in care delivery at all. Isomorphic Labs, the Alphabet-linked drug design company, announced a $5 billion Series C on November 17th, co-led by Greenoaks and Sequoia Capital with Andreessen Horowitz joining as a new investor, and disclosed no valuation. It changes nothing in a practice this year or next, which is rather the point: $5 billion went to designing molecules while $625 million went to a company that will talk to your patients."
+      ]
+    },
+    {
+      "id": "biz-means",
+      "title": "Business News: What this means for you",
+      "paragraphs": [
+        "Nothing here needs doing this month, which is rather the point of saying so. The question Oura's purchase raises is not whether a ring can replace you, but what your membership is charging for once continuous data and a prescription arrive on a subscription, and that is worth an answer before a patient asks it. Optum's retreat is the quieter signal: if selling to a large group has been the fallback plan, the largest employer of physicians in the country is now a seller."
+      ]
+    },
+    {
+      "id": "con-longevity",
+      "title": "Concierge Medicine News: Lead feature, what a cash-pay longevity workup can tell a patient",
+      "paragraphs": [
+        "The question patients have started asking is a simple one. A respected hospital is selling a several-thousand-dollar annual aging assessment – is it worth it, and what will it actually tell me? It is worth having an answer ready, because the people these programs are priced for are the people in a concierge panel, and the physician they will ask is you.",
+        "STAT began a reported series on October 6th describing cash-pay longevity clinics at Northwestern Medicine, Weill Cornell and Mayo Clinic. Its reporter went through assessments at hospital clinics in two states, measuring the heart, brain, lungs, eyes, ears, strength and fitness, including a VO2 max test and a DEXA body scan; Northwestern's program is a $5,500 annual package. Northwestern Medicine's own account of its Human Longevity Clinic, published when the clinic opened to the public on July 7th 2025, is more specific about the contents: cognitive, smell and hearing tests, heart and vascular testing, pulmonary function, body composition, strength, gait speed and balance, retinal imaging, and lab work including molecular clocks. A longevity physician reviews the results, the patient sees an exercise physiologist and a dietitian, and selected tests are repeated at six months.",
+        "Most of that panel is made of measurements that already mean something on their own. VO2 max, gait speed, grip strength, body composition, pulmonary function and retinal imaging are interpretable, repeatable, and attached to something a patient can change – a low VO2 max tells someone what to do differently, and the six-month retest tells them whether it worked. The composite aging scores are a different matter.",
+        "In other words, a longevity workup can tell a patient a good deal about their current physiology and very little about their rate of aging – and the second thing is what they came in hoping to hear.",
+        "The practical preparation is three things, and none of them takes long. Decide your position on composite biological age scores before a patient is standing in front of you holding a printout. Decide what you will do with results brought in from outside the practice – which findings you will work up, and which you will note and watch. And work out what the useful components would cost through your own practice, because if a patient wants VO2 max, body composition, strength and a careful lipid and metabolic panel, most of that can be arranged without the package, which makes it a question for whoever handles the practice's operations rather than a clinical one. The lesson worth carrying into every one of these conversations: the argument is almost never about the measurements, it is about what the package implies they add up to."
+      ]
+    },
+    {
+      "id": "con-peptides",
+      "title": "Concierge Medicine News: A consumer company has published a 152-entry peptide reference, and is taking pre-orders",
+      "paragraphs": [
+        "The item here is not a product launch. It is that Superpower, a consumer health company, now publishes a peptide library mapping 152 compounds to the part of the body they act on, sorted into categories including Hormones, Brain, Skin, Immune, Heart and Sexual, and tagged against a four-way legend – FDA-approved, In clinical trials, Not FDA-approved, and Cosmetic and topical. The names run from what a physician already prescribes to what exists only in trials: Semaglutide and Somatropin sit in the same index as Tesamorelin, Sermorelin, Ipamorelin, CJC-1295 and compounded Gonadorelin. Across the top of the page is a banner saying Superpower peptides are available for pre-order. As a reminder of why that combination is worth noticing: a reference library establishes authority, and a pre-order is what converts it.",
+        "The page carries no publication or review date, no statement that a physician reviews or prescribes anything, and no note that the content is not medical advice. The useful part for you is narrower than the page itself: knowing it exists, because a patient who has read it arrives already fluent in the names and already holding a framework that sorts them into approved and not. The lesson is the one the lead feature reaches by a different route – the material can be accurate while the framing is doing the selling."
+      ]
+    },
+    {
+      "id": "con-hsa",
+      "title": "Concierge Medicine News: HSA money can now pay for a direct primary care membership",
+      "paragraphs": [
+        "Treasury and the IRS issued Notice 2026-05 on December 9th 2025, and from January 1st this year an otherwise eligible individual enrolled in certain direct primary care service arrangements may contribute to a health savings account and may use HSA funds to pay the periodic fee. As a reminder, before this a direct primary care arrangement generally disqualified someone from contributing at all. For the first time, then, a patient paying a monthly primary care fee out of pocket may be able to pay it with pre-tax dollars – which changes the affordability conversation for membership primary care, and gives you a reason to understand precisely which arrangements qualify.",
+        "It also sharpens a distinction worth being careful about. A practice that bills insurance for primary care services generally sits outside the direct primary care definition, so do not assume the new treatment reaches your practice. Our October 27 blog post set out that distinction in full, and it is the one deciding whether this change reaches you at all. Benefits advisers summarizing the notice report that a qualifying arrangement must provide only primary care, must be paid as a fixed periodic fee that is the practitioner's sole compensation, and must not exceed $150 a month for an individual or $300 for family coverage, and that fees an employer pays are not reimbursable from an HSA. Unfortunately the IRS newsroom summary states none of those figures, so the limits should be confirmed in the text of the notice itself, and any question about your own arrangement is one for counsel rather than for this issue.",
+        "Medical Economics reported on October 19th that an employer direct primary care program slowed cost growth over five years, on savings claimed by the practice group and its benefits administrator, with no analyst named, no participant counts given and a sister-company relationship undisclosed. The direction is plausible and the arithmetic is unverifiable, which is roughly where most vendor-sourced savings claims in this space sit."
+      ]
+    },
+    {
+      "id": "con-means",
+      "title": "Concierge Medicine News: What this means for you",
+      "paragraphs": [
+        "The longevity preparation is set out above. Beyond it, two things. Decide your position on peptides before a patient arrives using the names, because the index they have read sorts compounds into approved and not without telling them what that distinction means. And on the health savings account change, establish whether your own billing structure puts you inside or outside the direct primary care definition, because that single fact decides whether the change reaches you at all, and it is a question for counsel rather than for this issue."
+      ]
+    },
+    {
+      "id": "tec-avery",
+      "title": "Technology News: An insurer's AI assistant is calling primary care offices to book appointments",
+      "paragraphs": [
+        "UnitedHealthcare introduced Avery, a generative AI assistant for members, on March 26th. Among its functions, the company says Avery can call network primary care providers to schedule appointments on a member's behalf. At announcement it was available to roughly 6.5 million members with employer-sponsored plans and 160,000 Medicare Advantage members, with a stated plan to reach 20.5 million commercial, Medicare and Medicaid members by the end of 2026.",
+        "This is the first item in this issue that arrives at your front desk rather than in your inbox. If the rollout reaches the stated scale, a share of the calls your staff take will come from software acting for a patient, and your scheduling policy was almost certainly written on the assumption that a human was calling. Worth deciding now, before it happens: whether your office books an appointment for a caller who is not the patient, how identity gets confirmed, and what your staff say when they are not sure who they are talking to. All of the figures above are the company's own, from its announcement – including the claim that about 90% of members who use Avery do not need a human advocate, a metric with no stated definition."
+      ]
+    },
+    {
+      "id": "tec-utah",
+      "title": "Technology News: Utah let a company issue first-time prescriptions by software",
+      "paragraphs": [
+        "Medical Economics reported on October 5th that Nolla Health has launched an acne service for Utah residents aged 18 and over through its Nolla Derm app, in which the software issues a treatment plan and a prescription after an informed-consent step, a 10 to 15 minute questionnaire and a face scan. The company says it is the first organization in the United States with regulatory approval for AI to issue initial prescriptions, that it worked with the Utah Office of Artificial Intelligence over several months, and that it consulted the Utah Medical Board before launch. The service starts at $4.99 a month with no office visit.",
+        "The structure is more informative than the product. Oversight is staged – a physician approves every prescription for the first 100 patients, reviews them daily through the first 500, and afterwards reviews a weekly sample – and the state or a physician can suspend the system outright. The software may only select from pre-approved topical pathways and cannot write an open-ended prescription. That is a template other states and other low-risk conditions are likely to copy, and it is the shape of the question you will eventually be asked to weigh in on. On limits: Utah only, acne only, adults only. The regulatory basis is described as work with a state office rather than a named statute, Medical Economics does not independently verify the first-in-the-nation claim, and the clinician-agreement rate above 96%, the 61-day average dermatology wait and the count of Utah counties without a dermatologist are all company-supplied figures."
+      ]
+    },
+    {
+      "id": "tec-cyber",
+      "title": "Technology News: Two cyber alerts in one week, one of them in the lab-ordering chain",
+      "paragraphs": [
+        "Medical Economics reported on October 23rd that Quest Diagnostics had learned two days earlier of unauthorized access to its Quanum Lab Services Manager – the system some clients use to order tests and view results – and believes an unauthorized party reached certain patient records including protected health information. Quest reported the incident to the SEC and says it is unrelated to the second alert that week: two critical PHP vulnerabilities, for which the PHP project released fixes on October 21st and which CISA, the NSA and the FBI urged organizations to patch immediately.",
+        "Both alerts land on your own dependencies rather than on a hospital's. The PHP flaws affect the software behind a large share of practice websites and patient-facing forms, which means asking your vendor whether they have patched and keeping the answer in writing. The Quest incident affects a workflow you may use every day, which means having a plan for ordering and retrieving results if access is interrupted, and an agreed answer for the patient who calls to ask whether their results were exposed. The scope was still undetermined when it was reported – Quest says it is still determining what data was involved and whose, and no figure for affected individuals has been published – so anything said to patients should stay inside what Quest has actually confirmed."
+      ]
+    },
+    {
+      "id": "tec-priorauth",
+      "title": "Technology News: Prior authorization goes electronic on January 1st, but only if your vendor built it",
+      "paragraphs": [
+        "From January 1st, the health plans you bill must be able to take a prior authorization request electronically, answer it electronically, and tell you why when they say no. That is the CMS Interoperability and Prior Authorization rule, CMS-0057-F. Part of it is already running: since January this year those plans have had to decide a standard request within seven calendar days and an urgent one within 72 hours, and to give a specific reason for a denial. What arrives on January 1st is the plumbing, a standard connection your software can use to send the request, attach the notes and get an answer back, instead of a fax and a phone call. Medical Economics set out on October 12th what to put to your vendor before then.",
+        "Here is the catch, and it is the whole item: the rule binds the plans, not you. None of it reaches your practice unless your electronic health record, your prior authorization tool or your billing company has built the connection at their end, so a plan can be entirely compliant on January 1st while your office is still faxing. Five questions are worth putting to your vendor in December: which payers go live on day one, whether the capability is in your current licence or priced separately, whether documentation attaches automatically, where a stalled request goes, and who is accountable when one sits. On scope, this covers Medicare Advantage, Medicaid and CHIP, and federal marketplace plans; employer-sponsored commercial plans and traditional Medicare sit outside it, and drug prior authorization is excluded altogether. Plans must add the electronic route but need not retire fax, so expect to run both for a while yet."
+      ]
+    },
+    {
+      "id": "tec-means",
+      "title": "Technology News: What this means for you",
+      "paragraphs": [
+        "One of these has a date and the rest have a direction. The date is January 1st, so ask your electronic health record vendor in December which payers go live and whether the capability sits in your current licence. The direction is that software is arriving both at the front desk and in the prescribing pathway, which makes two decisions worth taking early: what your staff do when a caller is not the patient, and what you say when someone asks whether the AI in their health app is safe. On the two security alerts the only action is asking your website host and your lab-ordering vendor what they patched, and keeping the answer in writing."
+      ]
+    },
+    {
+      "id": "signoff",
+      "title": "That is this month",
+      "paragraphs": [
+        "We will be back in December. If any of this is worth passing on, our LinkedIn page is where we post the public version. And if there is something you want covered next month, reply and tell us — the issue is better for being built around what you are actually being asked."
+      ]
+    }
+  ],
+  "faqs": [],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Oura: agreement to acquire Counsel Health, 2026-11-10 (company announcement, states no price)",
+      "url": "https://ouraring.com/blog/oura-to-acquire-counsel-health/",
+      "checkedOn": "2026-11-25"
+    },
+    {
+      "id": "s2",
+      "label": "TechCrunch: Oura to acquire Counsel Health for $625M, 2026-11-10 (source of the price, IPO postponement and revenue figures)",
+      "url": "https://techcrunch.com/2026/11/10/oura-to-acquire-ai-native-primary-care-startup-counsel-health-for-625m/",
+      "checkedOn": "2026-11-25"
+    },
+    {
+      "id": "s3",
+      "label": "Isomorphic Labs: $5 billion Series C, 2026-11-17",
+      "url": "https://www.isomorphiclabs.com/press/isomorphic-labs-funding",
+      "checkedOn": "2026-11-25"
+    },
+    {
+      "id": "s4",
+      "label": "STAT: hospital longevity clinics, 2026-10-06",
+      "url": "https://www.statnews.com/2026/10/06/hospitals-longevity-clinics-healthy-aging-wellness-trend/",
+      "checkedOn": "2026-11-07"
+    },
+    {
+      "id": "s5",
+      "label": "Northwestern Medicine: Human Longevity Clinic",
+      "url": "https://news.nm.org/do-you-really-know-your-age-how-chronological-and-biological-age-stack-up-at-northwestern-medicines-new-longevity-clinic/",
+      "checkedOn": "2026-11-07"
+    },
+    {
+      "id": "s6",
+      "label": "Superpower: peptide library (read as audience research, not as a source)",
+      "url": "https://superpower.com/guides/peptides?z=hormones",
+      "checkedOn": "2026-11-09"
+    },
+    {
+      "id": "s7",
+      "label": "IRS: Notice 2026-05, HSA eligibility for direct primary care, 2025-12-09",
+      "url": "https://www.irs.gov/newsroom/treasury-irs-provide-guidance-on-new-tax-benefits-for-health-savings-account-participants-under-the-one-big-beautiful-bill",
+      "checkedOn": "2026-10-25"
+    },
+    {
+      "id": "s8",
+      "label": "Medical Economics: employer direct primary care five-year results, 2026-10-19",
+      "url": "https://www.medicaleconomics.com/view/paying-for-direct-primary-care-through-employer-hras-slowed-cost-growth-over-five-years-data-show",
+      "checkedOn": "2026-11-07"
+    },
+    {
+      "id": "s9",
+      "label": "UnitedHealth Group: Avery AI companion, 2026-03-26 (all figures company-supplied)",
+      "url": "https://www.unitedhealthgroup.com/newsroom/2026/2026-03-26-uhc-introduces-ai-companion-empowering-people-with-simpler-navigation-personal-experience.html",
+      "checkedOn": "2026-11-07"
+    },
+    {
+      "id": "s10",
+      "label": "Medical Economics: Utah AI acne prescribing, 2026-10-05",
+      "url": "https://www.medicaleconomics.com/view/from-skin-scan-to-prescription-ai-acne-prescribing-launches-in-utah",
+      "checkedOn": "2026-11-07"
+    },
+    {
+      "id": "s11",
+      "label": "Medical Economics: Quest and PHP cyber alerts, 2026-10-23",
+      "url": "https://www.medicaleconomics.com/view/two-cyber-alerts-in-one-week-what-physicians-need-to-do-about-php2shell-and-the-quest",
+      "checkedOn": "2026-11-07"
+    },
+    {
+      "id": "s12",
+      "label": "Medical Economics: electronic prior authorization, what to ask vendors, 2026-10-12",
+      "url": "https://www.medicaleconomics.com/view/electronic-prior-auths-are-coming-here-s-what-physicians-must-ask-their-ehr-and-billing-vendors",
+      "checkedOn": "2026-11-07"
+    }
+  ],
+  "relatedLinks": [
+    {
+      "label": "Practice services",
+      "href": "/services"
+    },
+    {
+      "label": "What is concierge medicine?",
+      "href": "/blog/what-is-concierge-medicine"
+    },
+    {
+      "label": "Joining a practice",
+      "href": "/resources/joining-a-practice"
+    }
+  ],
+  "inlineLinks": [
+    {
+      "label": "said it had entered a definitive agreement to acquire Counsel Health",
+      "href": "https://ouraring.com/blog/oura-to-acquire-counsel-health/"
+    },
+    {
+      "label": "TechCrunch reported $625 million in cash",
+      "href": "https://techcrunch.com/2026/11/10/oura-to-acquire-ai-native-primary-care-startup-counsel-health-for-625m/"
+    },
+    {
+      "label": "announced a $5 billion Series C on November 17th",
+      "href": "https://www.isomorphiclabs.com/press/isomorphic-labs-funding"
+    },
+    {
+      "label": "STAT began a reported series on October 6th",
+      "href": "https://www.statnews.com/2026/10/06/hospitals-longevity-clinics-healthy-aging-wellness-trend/"
+    },
+    {
+      "label": "Northwestern Medicine's own account of its Human Longevity Clinic",
+      "href": "https://news.nm.org/do-you-really-know-your-age-how-chronological-and-biological-age-stack-up-at-northwestern-medicines-new-longevity-clinic/"
+    },
+    {
+      "label": "whoever handles the practice's operations",
+      "href": "/services"
+    },
+    {
+      "label": "Superpower, a consumer health company, now publishes a peptide library",
+      "href": "https://superpower.com/guides/peptides?z=hormones"
+    },
+    {
+      "label": "Treasury and the IRS issued Notice 2026-05",
+      "href": "https://www.irs.gov/newsroom/treasury-irs-provide-guidance-on-new-tax-benefits-for-health-savings-account-participants-under-the-one-big-beautiful-bill"
+    },
+    {
+      "label": "Our October 27 blog post set out that distinction in full",
+      "href": "/blog/what-is-concierge-medicine"
+    },
+    {
+      "label": "Medical Economics reported on October 19th",
+      "href": "https://www.medicaleconomics.com/view/paying-for-direct-primary-care-through-employer-hras-slowed-cost-growth-over-five-years-data-show"
+    },
+    {
+      "label": "UnitedHealthcare introduced Avery",
+      "href": "https://www.unitedhealthgroup.com/newsroom/2026/2026-03-26-uhc-introduces-ai-companion-empowering-people-with-simpler-navigation-personal-experience.html"
+    },
+    {
+      "label": "Medical Economics reported on October 5th",
+      "href": "https://www.medicaleconomics.com/view/from-skin-scan-to-prescription-ai-acne-prescribing-launches-in-utah"
+    },
+    {
+      "label": "Medical Economics reported on October 23rd",
+      "href": "https://www.medicaleconomics.com/view/two-cyber-alerts-in-one-week-what-physicians-need-to-do-about-php2shell-and-the-quest"
+    },
+    {
+      "label": "Medical Economics set out on October 12th",
+      "href": "https://www.medicaleconomics.com/view/electronic-prior-auths-are-coming-here-s-what-physicians-must-ask-their-ehr-and-billing-vendors"
+    },
+    {
+      "label": "our LinkedIn page",
+      "href": "https://www.linkedin.com/company/blue-angel-clinical-partners"
+    }
+  ]
+}

@@ -19,22 +19,24 @@ describe('Journal publication boundaries', () => {
   it('publishes only the explicitly approved article while automatic publication remains paused', () => {
     const approved = journalArticles.find((article) => article.slug === 'what-is-concierge-medicine')!;
     const secondApproved = journalArticles.find((article) => article.slug === 'questions-before-joining-concierge-practice')!;
+    const monthlyPreview = journalArticles.find((article) => article.slug === 'bacp-monthly-november-2026')!;
     const publicationDate = new Date('2026-11-02T20:00:00Z');
     const unapproved = { ...approved, slug: 'unapproved', status: 'published' as const };
     const draft = { ...approved, slug: 'draft', status: 'draft' as const };
     const future = { ...approved, publishedAt: '2027-04-01T16:00:00Z' };
     expect(journalCalendar.websitePublicationEnabled).toBe(false);
     expect(approved.status).toBe('published');
-    expect(journalCalendar.manuallyPublishedSlugs).toEqual([approved.slug, secondApproved.slug]);
+    expect(journalCalendar.manuallyPublishedSlugs).toEqual([approved.slug, secondApproved.slug, monthlyPreview.slug]);
     expect(secondApproved.status).toBe('published');
+    expect(monthlyPreview.status).toBe('published');
     expect(getPublishedArticles([approved, unapproved, draft], publicationDate).map((article) => article.slug)).toEqual([approved.slug]);
     expect(getPublishedArticles([future], publicationDate)).toEqual([]);
     expect(getPublishedArticles([approved], publicationDate, false, [])).toEqual([]);
   });
-  it('plans 26 distinct weekly slots and 13 full features', () => {
+  it('plans 27 calendar briefs, 26 weekly slots plus the monthly preview, and 13 full features', () => {
     const entries = journalCalendar.entries;
-    expect(entries).toHaveLength(26);
-    expect(new Set(entries.map((entry) => entry.id)).size).toBe(26);
+    expect(entries).toHaveLength(27);
+    expect(new Set(entries.map((entry) => entry.id)).size).toBe(27);
     expect(entries.filter((entry) => entry.format === 'Feature')).toHaveLength(13);
     entries.forEach((entry, index) => {
       expect(new Date(entry.date + 'T12:00:00Z').getUTCDay()).toBe(5);

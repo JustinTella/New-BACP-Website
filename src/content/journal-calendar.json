@@ -5,7 +5,7 @@
   "timezone": "America/Los_Angeles",
   "publishTime": "09:00",
   "startsOn": "2026-10-16",
-  "endsOn": "2027-04-15",
+  "endsOn": "2027-04-16",
   "entries": [
     {
       "id": "what-is-concierge-medicine",
@@ -292,10 +292,22 @@
       "brief": "A downloadable-in-spirit checklist of questions across staffing, systems, coverage and succession, with clear links to deeper guides.",
       "internalLink": "/resources",
       "sourceGuidance": "Existing journal articles, BACP resources and updated authoritative sources."
+    },
+    {
+      "id": "bacp-monthly-november-2026",
+      "date": "2027-04-16",
+      "title": "BACP Monthly: AI Tools, Longevity & Concierge Market Watch",
+      "format": "Field note",
+      "category": "BACP Monthly",
+      "primaryKeyword": "concierge medicine monthly update",
+      "brief": "PREVIEW SCAFFOLD ONLY. The BACP Monthly is an internal physician update and is not part of the public weekly journal plan. This entry exists so the November 2026 monthly can be rendered on the noindexed preview site for review, and should not be copied to the live repository.",
+      "internalLink": "/services",
+      "sourceGuidance": "Internal monthly. Sources are carried on the article itself."
     }
   ],
   "manuallyPublishedSlugs": [
     "what-is-concierge-medicine",
-    "questions-before-joining-concierge-practice"
+    "questions-before-joining-concierge-practice",
+    "bacp-monthly-november-2026"
   ]
 }
