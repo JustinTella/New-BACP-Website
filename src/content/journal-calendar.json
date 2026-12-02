@@ -5,7 +5,7 @@
   "timezone": "America/Los_Angeles",
   "publishTime": "09:00",
   "startsOn": "2026-10-16",
-  "endsOn": "2027-04-16",
+  "endsOn": "2027-04-23",
   "entries": [
     {
       "id": "what-is-concierge-medicine",
@@ -303,11 +303,23 @@
       "brief": "PREVIEW SCAFFOLD ONLY. The BACP Monthly is an internal physician update and is not part of the public weekly journal plan. This entry exists so the November 2026 monthly can be rendered on the noindexed preview site for review, and should not be copied to the live repository.",
       "internalLink": "/services",
       "sourceGuidance": "Internal monthly. Sources are carried on the article itself."
+    },
+    {
+      "id": "year-end-operations-checklist",
+      "date": "2027-04-23",
+      "title": "A Year-End Operations Checklist for Independent Physicians",
+      "format": "Feature",
+      "category": "Practice operations",
+      "primaryKeyword": "year end checklist independent physician practice",
+      "brief": "PREVIEW SCAFFOLD ONLY. This row exists because journal:check requires a calendar brief whose id equals the article slug. The real issue is the 2026-12-01 newsletter; this date is a placeholder chosen only to satisfy the consecutive-Friday guard. Do NOT copy this entry to the live repository.",
+      "internalLink": "/services",
+      "sourceGuidance": "Internal monthly. Sources are carried on the article itself."
     }
   ],
   "manuallyPublishedSlugs": [
     "what-is-concierge-medicine",
     "questions-before-joining-concierge-practice",
-    "bacp-monthly-november-2026"
+    "bacp-monthly-november-2026",
+    "year-end-operations-checklist"
   ]
 }

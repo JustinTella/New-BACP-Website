@@ -1,0 +1,199 @@
+{
+  "slug": "year-end-operations-checklist",
+  "title": "A Year-End Operations Checklist for Independent Physicians",
+  "description": "The year-end items that carry a real deadline for an independent or concierge practice, separated from the ones that can wait until February: the MIPS exception window, the January 1st prior authorization rule, the 2027 fee schedule, and first-quarter hiring.",
+  "excerpt": "Most year-end checklists are useless because they mix dated obligations with good intentions. The deadlines that genuinely fall in December, what changes on January 1st, and what is safe to leave until February.",
+  "category": "Practice operations",
+  "format": "Feature",
+  "status": "published",
+  "publishedAt": "2026-12-01T09:00:00-08:00",
+  "modifiedAt": "2026-12-02T12:00:00-08:00",
+  "author": "Blue Angel Journal",
+  "aiAssisted": true,
+  "intro": "Most year-end checklists mix two kinds of item, and the mixing is what makes them useless. Some have a date attached and a consequence for missing it. The rest are good intentions that have been on the list since spring and will still be there in March. Missing the first kind costs money; doing the second kind in February costs nothing at all. So what follows is sorted – the dated items first, with their dates, then the work that belongs in December only because that is when there is room for it.",
+  "takeaways": [
+    "Two things fall on December 31st: the performance year ends and the MIPS exception applications window closes, and the exception is the only item on the page with no January version.",
+    "Electronic prior authorization becomes mandatory for covered plans on January 1st, but the rule binds the plans rather than you, so whether your practice feels it is a question for your vendor in December.",
+    "The 2027 conversion factor falls to $32.63 for most clinicians, and the larger driver is the expiry of a one-year increase rather than a new cut.",
+    "For a first-quarter hire, the start date and the first paid claim are separate milestones, and timely-filing limits keep running while a payer is still pending."
+  ],
+  "sections": [
+    {
+      "id": "sort-the-list",
+      "title": "Sort the list before you work it",
+      "paragraphs": [
+        "One filter before you start. Several items below apply only if your practice bills Medicare. A concierge practice that bills insurance alongside a membership fee is in scope. A direct primary care practice that does not bill Medicare for primary care can skip the first section and start at hiring. Our October 27 issue sets out that distinction properly, if it is not already settled where you work."
+      ]
+    },
+    {
+      "id": "qpp-calendar",
+      "title": "The Quality Payment Program calendar",
+      "paragraphs": [
+        "Four dates, all from the CMS Quality Payment Program timeline for the 2026 performance year. Most of what follows runs through MIPS, the Merit-based Incentive Payment System, which scores a practice on what it reports and adjusts its Medicare payment up or down two years later.",
+        "November 30th 2026, already passed. MIPS Value Pathways registration for the 2026 performance year has closed. If you meant to report an MVP and did not register, that route is closed for 2026, and the 2027 window opens in April.",
+        "December 31st 2026. Two things fall on it. The performance year ends, and the MIPS exception applications window closes. That window covers the Extreme and Uncontrollable Circumstances exception, which can apply to any or all performance categories, and the Hardship exception to the Promoting Interoperability category.",
+        "December. MIPS eligibility is finalized for the performance year. Check your status rather than assuming last year's carried over.",
+        "January 4th to March 31st 2027. The submission window for 2026 data. The resulting payment adjustment does not take effect until January 1st 2028.",
+        "Of those, the one that actually needs December is the exception application, because it is the only one with no January version. If something happened this year that makes reporting unreasonable, December 31st is where that conversation ends. It is also the cheapest thing on this page: an application, not a project.",
+        "The adjustment from this year's reporting does not reach your account until 2028, which is worth knowing before you spend the last two weeks of December on a submission window that does not open until January 4th."
+      ]
+    },
+    {
+      "id": "january-1st",
+      "title": "What changes on January 1st",
+      "paragraphs": [
+        "Two things change, one settled and one not.",
+        "From January 1st, the health plans you bill must be able to take a prior authorization request electronically, answer it electronically, and tell you why when they say no. That is the CMS Interoperability and Prior Authorization rule, CMS-0057-F, and Medical Economics set out on October 12th what to put to your vendor before then. The catch is that the rule binds the plans rather than you. None of it reaches your practice unless your electronic health record, your prior authorization tool or your billing company has built the connection at their end, so a plan can be entirely compliant on January 1st while your office is still faxing.",
+        "That makes it a December conversation rather than a January surprise, and the questions are concrete: which payers go live on day one, whether the capability sits in your current license or is priced separately, whether documentation attaches automatically, where a stalled request goes, and who is accountable when one sits. On scope, this covers Medicare Advantage, Medicaid and the Children's Health Insurance Program, and federal marketplace plans. Employer-sponsored commercial plans and traditional Medicare sit outside it. Plans must add the electronic route but need not retire fax, so expect to run both for a while yet.",
+        "The second change is the fee schedule. CMS, the federal agency that sets what Medicare pays for each service, published the 2027 final rule on November 4th. Medicare prices a service by multiplying the value it assigns that service by a single dollar figure called the conversion factor, which means one number moves every fee at once. For 2027 it falls to $32.63 for most clinicians, down 2.31 percent from $33.40, and to $32.95 in qualifying alternative payment models, down 1.83 percent from $33.57. Both came in deeper than the July proposal. The larger driver, though, is not a new cut at all. It is the expiry of the one-year 2.5 percent increase that applied through 2026.",
+        "Two other changes in the same rule matter more than the headline number for a primary care practice. G2211 becomes modifier B1, which raises the associated evaluation and management payment by 16 percent rather than adding a flat amount, with a voluntary B2 modifier at 32 percent for participants in the Shared Savings Program or the Long-term Enhanced ACO Design model – an accountable care organization being a group that takes shared responsibility for the cost of a patient population. And the same-day penalty was softened between proposal and final: where a separately identifiable office visit is billed with modifier 25 alongside a 0-day global procedure by the same specialty in the same group, the lower-paid service is now paid at 80 percent rather than the 50 percent proposed. These figures are final rather than proposed, so a 2027 budget can be built on them. Confirm them against the CMS fact sheet before anything contractual keys off them."
+      ]
+    },
+    {
+      "id": "hiring",
+      "title": "Hiring, and the gap between a start date and a paid claim",
+      "paragraphs": [
+        "If anyone starts in the first quarter, credentialing and payer enrollment are December work. Writing in Medical Economics on October 30th, billing manager Zunaid Khan reports that a physician's start date and your first paid claim are separate milestones, and that payers recognize the physician, the location and the group billing relationship each on their own schedule.",
+        "Three concrete things set that clock. The DataSpring profile, formerly CAQH, attests on a 120-day cycle, or 180 days in Illinois. A Medicare contractor's request for additional information carries a 30-day response window. And timely-filing limits keep running while a payer is still pending, which is the one that quietly converts a delay into a write-off.",
+        "The failure modes he lists are ordinary ones: treating the first day as the first billable day, assuming a payer relationship at a former employer follows the physician to a new practice and location, reading a portal receipt as an approval, and letting an information request sit because it did not arrive looking like a deadline. None of those feels like a mistake at the moment it is made, which is why the fix has to be structural rather than attentive. Assign an owner and a backup for each payer now, and track effective dates rather than submission dates. A start date is a decision you make; an effective date is a decision a payer makes, and only the second one pays you."
+      ]
+    },
+    {
+      "id": "vendors",
+      "title": "Vendors, renewals, and two security questions specific to this year",
+      "paragraphs": [
+        "December is when renewals surface, and this year two particular checks belong in the same conversation. On October 21st the PHP project released fixes for two critical flaws in PHP, which runs a large share of practice websites and patient-facing forms, and CISA, the federal cybersecurity agency, together with the NSA and the FBI, urged organizations to patch immediately. For most practices this is a question for whoever hosts your site, not work anyone does in-house. Ask them in writing whether they have patched, and keep the answer.",
+        "The same week, Quest Diagnostics said it had learned of unauthorized access to its Quanum Lab Services Manager, the system some clients use to order tests and view results, and that an unauthorized party had reached certain patient records. The scope was still undetermined when it was reported. If you order through that system, the December work is a plan for ordering and retrieving results if access is interrupted, and an agreed answer for the patient who calls to ask whether their results were exposed, kept inside what Quest has actually confirmed rather than what seems likely.",
+        "For the renewals themselves the questions do not change from year to year: what the service level actually commits to, what happens to your data if you leave, who owns an integration when it breaks, and whether the renewal price is the price you were quoted. Ask them in writing, and ask them in December, while the other party still wants your signature."
+      ]
+    },
+    {
+      "id": "coverage",
+      "title": "Coverage, and telling people about it",
+      "paragraphs": [
+        "Decide the holiday coverage schedule before December rather than during it. Who is on, which days, how a patient reaches them, what a covering clinician can do with the chart, and what the office says when someone calls. Then tell patients in the way they actually read, which is usually not the portal. A practice whose membership promises access has made a promise that does not pause for a holiday, and the distance between that promise and the week of December 28th is where relationship-based practices lose people. This month the job is only deciding who is on, because that is the part that cannot be settled quickly later."
+      ]
+    },
+    {
+      "id": "money",
+      "title": "The money items, and where to stop",
+      "paragraphs": [
+        "Reconciliations are worth doing while the year is still fresh: membership billing against the current member list, outstanding claims by payer and by age, the vendor spend you meant to review in June, and any payment that failed quietly and was never chased. In a membership practice, membership billing is the revenue cycle rather than an administrative detail, so December is a good month to confirm who is actually being charged what, and, more to the point, who is not. Where an operations partner holds that work, confirm which side owns the reconciliation itself.",
+        "Past that point the work belongs to your accountant and your attorney. Year-end tax position, entity structure, compensation decisions, and how a membership fee interacts with Medicare billing are not checklist items, and nothing here is advice on any of them."
+      ]
+    },
+    {
+      "id": "what-can-wait",
+      "title": "What can wait",
+      "paragraphs": [
+        "The website refresh, the new intake form, the policy manual nobody has opened since it was written, the system migration. None of these has a date attached, none of them improves for being done in the last two weeks of December, and every one of them competes with the items above. February is a better month for all four, and saying so out loud, to yourself and to whoever keeps raising them, is usually what stops them from eating January."
+      ]
+    },
+    {
+      "id": "the-takeaway",
+      "title": "The takeaway",
+      "paragraphs": [
+        "Walk the list once with a calendar open and mark only the items that carry a date: December 31st, January 4th, and whatever your vendor tells you about January 1st. Everything else is scheduling rather than deadline.",
+        "December is not a month for finishing things. If the only two you finish are an exception application and a straight answer out of your electronic health record vendor, the month has paid for itself."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Which year-end items actually carry a deadline?",
+      "answer": "Three dates. December 31st, when the 2026 performance year ends and the MIPS exception applications window closes. January 1st, when covered health plans must operate an electronic prior authorization route. And January 4th, when the submission window for 2026 data opens and runs to March 31st. Everything else in a typical year-end list is scheduling rather than deadline."
+    },
+    {
+      "question": "Does the prior authorization rule mean my practice gets electronic prior auth on January 1st?",
+      "answer": "Not by itself. CMS-0057-F binds the health plans, not physicians. The benefit reaches your practice only if your electronic health record, your prior authorization tool or your billing company has built the connection at their end, so a plan can be fully compliant on January 1st while your office is still faxing. It also covers Medicare Advantage, Medicaid and CHIP, and federal marketplace plans only, and plans may keep fax running alongside."
+    },
+    {
+      "question": "Do these items apply to a direct primary care practice?",
+      "answer": "Several of them apply only if the practice bills Medicare. A concierge practice that bills insurance alongside a membership fee is in scope. A direct primary care practice that does not bill Medicare for primary care can skip the Quality Payment Program section entirely and start at hiring and credentialing."
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "CMS: Quality Payment Program timeline, 2026 performance year",
+      "url": "https://qpp.cms.gov/resources/timeline",
+      "checkedOn": "2026-11-25"
+    },
+    {
+      "id": "s2",
+      "label": "Medical Economics: Electronic prior auths are coming, what physicians must ask their EHR and billing vendors, October 12 2026",
+      "url": "https://www.medicaleconomics.com/view/electronic-prior-auths-are-coming-here-s-what-physicians-must-ask-their-ehr-and-billing-vendors",
+      "checkedOn": "2026-11-25"
+    },
+    {
+      "id": "s3",
+      "label": "Medical Economics: Medicare's final 2027 fee schedule cuts physician pay more than proposed but softens the same-day visit penalty, November 4 2026",
+      "url": "https://www.medicaleconomics.com/view/medicare-s-final-2027-fee-schedule-cuts-physician-pay-more-than-proposed-but-softens-the-same-day-visit-penalty",
+      "checkedOn": "2026-11-25"
+    },
+    {
+      "id": "s4",
+      "label": "Medical Economics: How to plan physician credentialing and payer enrollment before a new hire starts, Zunaid Khan, October 30 2026",
+      "url": "https://www.medicaleconomics.com/view/how-to-plan-physician-credentialing-and-payer-enrollment-before-a-new-hire-starts",
+      "checkedOn": "2026-11-25"
+    },
+    {
+      "id": "s5",
+      "label": "Medical Economics: Two cyber alerts in one week, what physicians need to do about PHP2Shell and the Quest incident, October 23 2026",
+      "url": "https://www.medicaleconomics.com/view/two-cyber-alerts-in-one-week-what-physicians-need-to-do-about-php2shell-and-the-quest",
+      "checkedOn": "2026-11-25"
+    },
+    {
+      "id": "s6",
+      "label": "Blue Angel Journal: What Is Concierge Medicine? A Physician's Guide to Independent Practice, October 27 2026",
+      "url": "https://blueangelclinical.com/blog/what-is-concierge-medicine",
+      "checkedOn": "2026-11-25"
+    },
+    {
+      "id": "s7",
+      "label": "Blue Angel Clinical Partners: Practice support",
+      "url": "https://blueangelclinical.com/services",
+      "checkedOn": "2026-11-25"
+    }
+  ],
+  "relatedLinks": [
+    {
+      "label": "What is concierge medicine",
+      "href": "/blog/what-is-concierge-medicine"
+    },
+    {
+      "label": "Practice support",
+      "href": "/services"
+    }
+  ],
+  "inlineLinks": [
+    {
+      "label": "Our October 27 issue sets out that distinction properly",
+      "href": "/blog/what-is-concierge-medicine"
+    },
+    {
+      "label": "the CMS Quality Payment Program timeline",
+      "href": "https://qpp.cms.gov/resources/timeline"
+    },
+    {
+      "label": "Medical Economics set out on October 12th",
+      "href": "https://www.medicaleconomics.com/view/electronic-prior-auths-are-coming-here-s-what-physicians-must-ask-their-ehr-and-billing-vendors"
+    },
+    {
+      "label": "published the 2027 final rule on November 4th",
+      "href": "https://www.medicaleconomics.com/view/medicare-s-final-2027-fee-schedule-cuts-physician-pay-more-than-proposed-but-softens-the-same-day-visit-penalty"
+    },
+    {
+      "label": "billing manager Zunaid Khan",
+      "href": "https://www.medicaleconomics.com/view/how-to-plan-physician-credentialing-and-payer-enrollment-before-a-new-hire-starts"
+    },
+    {
+      "label": "two critical flaws in PHP",
+      "href": "https://www.medicaleconomics.com/view/two-cyber-alerts-in-one-week-what-physicians-need-to-do-about-php2shell-and-the-quest"
+    },
+    {
+      "label": "an operations partner holds that work",
+      "href": "/services"
+    }
+  ]
+}
